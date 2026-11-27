@@ -25,7 +25,7 @@ const images = [
   },
 ];
 
-const galleryContainer = document.querySelector('gallery');
+const galleryContainer = document.querySelector('.gallery');
 function createGallery(images) {
   return `
       <li class="gallery-card">
@@ -33,7 +33,5 @@ function createGallery(images) {
       </li>
   `;
 }
-const galleryCardsMarkup = images
-  .map(image => createCardMarkup(image))
-  .join('');
+const galleryCardsMarkup = images.map(image => createGallery(image)).join('');
 galleryContainer.insertAdjacentHTML('afterbegin', galleryCardsMarkup);
