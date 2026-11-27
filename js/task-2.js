@@ -26,10 +26,11 @@ const images = [
 ];
 
 const galleryContainer = document.querySelector('.gallery');
-function createGallery(image) {
+
+function createGallery({ url, alt }) {
   return `
       <li class="gallery-card">
-        <img src="${image.url}" alt="${image.alt}" width="300" height="200">
+        <img src="${url}" alt="${alt}" width="300" height="200">
       </li>
   `;
 }
